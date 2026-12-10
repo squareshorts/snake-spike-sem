@@ -1,0 +1,4 @@
+Source: https://doi.org/10.1038/s41467-025-60567-x
+Workbook: 41467_2025_60567_MOESM8_ESM.xlsx
+SHA-256: 0832221ab4a1f2c74d611d4f7421392031cdcc493442a5ee9b497b9f9ed56af7
+Original workbook not redistributed.
